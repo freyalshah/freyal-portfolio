@@ -6,6 +6,15 @@
 <title>Freyal Shah portfolio</title>
 <meta name="claude:search" content="A personal portfolio website for a full-stack software engineer, with experience, open-source projects, skills, education and contact links. The opening screen is a deep green transit-style route map that plots the career path as stations. Also known as a developer portfolio, personal site or online CV.">
 <meta name="description" content="Freyal Shah, full-stack software engineer: GIS platforms, ASP.NET Core and Node.js APIs, and autonomous AI agents built with Claude Code, n8n and Azure DevOps.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Freyal Shah, full-stack software engineer">
+<meta property="og:description" content="GIS platforms, ASP.NET Core and Node.js APIs, and autonomous AI agents built with Claude Code, n8n and Azure DevOps.">
+<meta property="og:url" content="https://freyalshah.vercel.app/">
+<meta property="og:image" content="https://freyalshah.vercel.app/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Freyal Shah, full-stack software engineer, on a deep green route map">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -40,11 +49,21 @@ nav b i{width:14px;height:14px;border-radius:50%;background:var(--lime);box-shad
 nav .links{display:flex;gap:4px;overflow-x:auto}
 nav .links a{color:#e9f3ef;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:500;flex:none}
 nav .links a:hover{background:rgba(230,245,200,.12);color:#fff}
+nav .links a.dl{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;margin-left:6px;border-radius:50%;background:var(--lime);color:var(--green);transition:transform .2s,background .2s}
+nav .links a.dl:hover{background:#fff;color:var(--green);transform:translateY(-2px)}
+nav .links a.dl svg{width:20px;height:20px}
+nav .links{align-items:center}
 
 /* hero */
 .hero{background:var(--green);color:#fff;padding-bottom:0}
 .hero .grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,4vw,56px);align-items:center}
 .hero h1{font-size:clamp(44px,6vw,64px);letter-spacing:-.02em}
+.hero .hi{font:600 clamp(20px,2.4vw,26px)/1.2 "Inter Tight",Inter,sans-serif;color:var(--lime);margin-bottom:8px;animation:rise .7s cubic-bezier(.2,.7,.3,1) both}
+.intro{display:flex;align-items:center;gap:clamp(16px,2.4vw,28px)}
+.me{flex:none;width:clamp(96px,11vw,136px);height:auto;aspect-ratio:1;object-fit:cover;border-radius:50%;border:5px solid var(--lime);box-shadow:0 0 0 6px var(--green),0 0 0 8px rgba(230,245,200,.35);animation:popin .6s cubic-bezier(.3,1.6,.5,1) both;transition:transform .3s}
+@keyframes popin{from{opacity:0;transform:scale(.4)}to{opacity:1;transform:none}}
+.me:hover{transform:rotate(-4deg) scale(1.04)}
+@media(max-width:480px){.intro{flex-direction:column;align-items:flex-start}}
 .hero .role{font-size:clamp(19px,2vw,22px);color:var(--lime);margin:14px 0 20px;font-weight:500}
 .hero .sum{color:#d6e6df;max-width:60ch;font-size:17px}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
@@ -215,6 +234,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
    <a href="#projects">Projects</a>
    <a href="#skills">Skills</a>
    <a href="#contact">Contact</a>
+   <a class="dl" href="Freyal_Shah_Resume.pdf" download="Freyal_Shah_Resume.pdf" aria-label="Download resume (PDF)" title="Download resume (PDF)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg></a>
   </div>
  </div>
 </nav>
@@ -223,12 +243,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
  <div class="wrap">
   <div class="grid">
    <div>
-    <h1>Freyal Shah</h1>
-    <p class="role">Full-stack software engineer · Ahmedabad, India</p>
-    <p class="sum">Full-stack software engineer with 2+ years of experience, including 1+ year in AI-assisted software development. I build enterprise web applications and backend APIs with ASP.NET Core, Angular, Vue.js, Node.js and PostgreSQL, and I architected an autonomous AI agent that automates the software development lifecycle using Claude Code, n8n and Azure DevOps.</p>
+    <div class="intro">
+     <img class="me" src="freyal-photo.jpg" width="480" height="480" alt="Portrait of Freyal Shah">
+     <div>
+      <p class="hi">Hi, I am</p>
+      <h1>Freyal</h1>
+     </div>
+    </div>
+    <p class="role">A full-stack software engineer based in Ahmedabad, India.</p>
+    <p class="sum">I build enterprise web apps and backend APIs with ASP.NET Core, Angular, Vue.js and Node.js, and autonomous AI agents with Claude Code, n8n and Azure DevOps.</p>
     <div class="btns">
      <a class="btn p" href="#projects">See my projects</a>
-     <a class="btn s" href="Freyal_Shah_Resume.pdf" download="Freyal_Shah_Resume.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M6 10l6 6 6-6M4 20h16"/></svg>Download resume</a>
      <a class="btn s" href="https://github.com/freyalshah"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></svg>GitHub</a>
      <a class="btn s" href="https://www.linkedin.com/in/freyal-shah-843651219/"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></svg>LinkedIn</a>
     </div>
@@ -374,7 +399,6 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;
   <ul class="clinks">
    <li><button type="button" id="copymail"><b>Email</b><span id="mailtext">freyalshah2002@gmail.com · copy</span></button></li>
    <li><a href="https://www.linkedin.com/in/freyal-shah-843651219/"><b>LinkedIn</b><span>in/freyal-shah</span></a></li>
-   <li><a href="Freyal_Shah_Resume.pdf" download="Freyal_Shah_Resume.pdf"><b>Resume</b><span>Download PDF</span></a></li>
    <li><a href="https://github.com/freyalshah"><b>GitHub</b><span>@freyalshah</span></a></li>
    <li><a href="https://www.naukri.com/code360/profile/52cb09b0-cff5-48ef-88fa-8cc435f8ac7e"><b>Coding Ninjas</b><span>Code360 profile</span></a></li>
   </ul>
@@ -412,16 +436,14 @@ if(!still){
 
 const jobs=[
  {role:'Software Engineer',org:'Halma Plc, Ahmedabad',when:'Jul 2024 – Present',now:true,
-  pts:['Created an interactive map interface in a GIS application using MapTalks, OpenStreetMap, Vue.js, Node.js and PostgreSQL (PostGIS). Delivered full-stack enhancements including multi-file import of pipes, roads and related geographic data, and custom export to CSV, SHP and KMZ. Fixed multiple bugs for better usability and stability.',
-   'Built a bidirectional data sync system between master and client services for geospatial data using ASP.NET Core RESTful APIs. Chunk-wise stream processing cut memory consumption by 35% and improved throughput by 40% for datasets of 500K+ records.',
-   'Engineered an automated offline and online installer for on-premises deployment of the GIS PWA using NSSM-based Windows service management, covering Node.js and PostgreSQL/PostGIS setup through to running the PWA. Real-time log monitoring eased debugging, and deployment time fell from 2 hours to 45 minutes per installation.',
-   'Designed and shipped a Microsoft Entra ID login-based License Management Portal (Angular + ASP.NET Core) with full CRUD for managing client license keys across multiple products.',
-   'Authored SQL migration scripts and executed a production schema migration for an internal web app, with zero data loss across 25+ database tables.',
-   'Implemented real-time push notifications in a mobile app using Azure Notification Hub.'],
+  pts:['Created an interactive GIS map with MapTalks, OpenStreetMap, Vue.js, Node.js and PostGIS, including multi-file import of pipes and roads and export to CSV, SHP and KMZ.',
+   'Built bidirectional geospatial data sync on ASP.NET Core APIs. Chunk-wise streaming cut memory use by 35% and raised throughput by 40% on 500K+ records.',
+   'Automated the on-premises installer for the GIS PWA, cutting each deployment from 2 hours to 45 minutes.',
+   'Shipped an Entra ID license management portal (Angular + ASP.NET Core), a zero-data-loss migration of 25+ tables, and Azure push notifications.'],
   tags:['Vue.js','Node.js','PostGIS','MapTalks','ASP.NET Core','Angular','Entra ID','Azure Notification Hub']},
  {role:'Software Engineer Intern',org:'Halma Plc, Ahmedabad',when:'Jan 2024 – Jun 2024',
-  pts:['Developed and secured RESTful APIs in ASP.NET Core with JWT authentication and role-based authorization, applying SOLID principles and OOP for scalable, maintainable backend services.',
-   'Performed static code analysis with SonarQube, reducing code duplication and resolving performance and security vulnerabilities.'],
+  pts:['Built secure ASP.NET Core REST APIs with JWT authentication and role-based authorization.',
+   'Used SonarQube static analysis to cut code duplication and fix performance and security issues.'],
   tags:['ASP.NET Core','C#','JWT','SonarQube']}
 ];
 const tagList=a=>`<ul class="tags">${a.map(t=>`<li>${t}</li>`).join('')}</ul>`;
